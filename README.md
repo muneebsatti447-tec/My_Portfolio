@@ -1,29 +1,115 @@
-# Muhammad Muneeb — Developer Portfolio
+# Muneeb – 3D Developer Portfolio
 
-A static portfolio hosted on Vercel, using Firebase Authentication for the Admin Panel, Firestore for portfolio content, and Firebase Storage for newly uploaded images.
+A modern, responsive and interactive developer portfolio designed to showcase my skills, projects, education and professional experience.
 
-## Run locally
-From this folder:
-```bash
-python -m http.server 8080
+## 🚀 Features
+
+- Modern dark glassmorphism UI
+- Interactive 3D avatar
+- Responsive design for desktop, tablet and mobile
+- About Me section
+- Skills and services showcase
+- Project portfolio with multiple images
+- Education and experience details
+- Contact section
+- Customizable theme colors
+- Admin dashboard for managing portfolio content
+- Firebase integration for storing and syncing portfolio data
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Python (local development server)
+- Firebase Authentication
+- Firebase Firestore
+- 3D Models (GLB)
+
+## 📂 Project Structure
+
+```text
+Muneeb-Portfolio/
+│
+├── assets/
+├── css/
+├── images/
+├── js/
+├── static/
+│   └── models/
+├── admin.html
+├── index.html
+├── README.md
+└── firebase-config.js
 ```
-Open `http://localhost:8080`.
 
-## Admin Panel
-Open `/admin.html` and sign in with the admin account created in Firebase Authentication (Email/Password).
+*Note: Folder structure may vary depending on the latest project version.*
 
-Projects and profile settings are saved in Firestore at `site/portfolio`.
+## 💻 Run Locally
 
-## One-time migration
-Open `/migrate.html`, sign in, scan the bundled `js/project_data.js`, `data/portfolio-config.json`, and (if supplied) legacy browser localStorage data, then migrate the merged result to Firestore. Read `FIREBASE_SETUP.md` first.
+### 1. Clone Repository
 
-## Firebase rules
-Replace the admin email placeholder in `firestore.rules` and `storage.rules` before deploying rules. Never enable public writes.
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-## Hosting
-Deploy this folder to Vercel. Firebase Hosting is not required.
+### 2. Open Project Folder
 
+```bash
+cd Muneeb-Portfolio
+```
 
-## Images on Firebase Spark plan
+### 3. Start Local Server
 
-This version stores compressed Base64 image data URLs directly in Firestore. It does not initialize or call Firebase Storage. The combined portfolio document is limited to an 850 KB safety threshold because Firestore documents have a 1 MiB maximum. If the save reports a size error, reduce the number or size of images.
+```bash
+python -m http.server 5500 --bind 127.0.0.1
+```
+
+### 4. Open in Browser
+
+Portfolio:
+
+```text
+http://127.0.0.1:5500/
+```
+
+Admin Dashboard:
+
+```text
+http://127.0.0.1:5500/admin.html
+```
+
+## 🔥 Firebase Setup
+
+1. Create a Firebase project.
+2. Enable Firebase Authentication.
+3. Enable Email/Password sign-in.
+4. Create a Cloud Firestore database.
+5. Add your Firebase configuration to the project.
+6. Configure Firestore security rules to protect your data.
+
+**Important:** Never upload private credentials or service account keys to a public GitHub repository.
+
+## 🎨 Customization
+
+You can customize:
+
+- Profile information
+- Profile image
+- About section
+- Education details
+- Projects and project images
+- Theme and accent colors
+
+Use the Admin Dashboard to manage supported portfolio content.
+
+## 👨‍💻 Developer
+
+**Muhammad Muneeb**
+
+- GitHub: [muneebsatti447-tec](https://github.com/muneebsatti447-tec)
+- Portfolio: Add your live portfolio URL here.
+
+## 📄 License
+
+This project is created for personal portfolio and professional presentation purposes.
