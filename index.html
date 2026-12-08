@@ -1,0 +1,1286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Muhammad Muneeb | Developer Portfolio</title>
+
+    <meta name="description"
+        content="Portfolio of Muhammad Muneeb. Specialized in App Development, Web Development, and Trading Bot Development.">
+
+    <meta name="theme-color" content="#090710">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .footer-admin-link {
+            margin-left: 14px;
+            color: var(--accent);
+            text-decoration: none;
+            font-size: .82rem;
+            opacity: .85;
+            transition: opacity .2s;
+        }
+
+        .footer-admin-link:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        #customizer-trigger,
+        #customizer-panel,
+        #modal-btn-edit,
+        #modal-btn-delete {
+            display: none !important;
+        }
+
+        /* ================= PREMIUM ABOUT SECTION ================= */
+
+        .about-premium {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-premium::before {
+            content: "";
+            position: absolute;
+            width: 380px;
+            height: 380px;
+            top: 15%;
+            left: -180px;
+            background: var(--accent);
+            opacity: .07;
+            filter: blur(120px);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .about-premium .section-title {
+            margin-bottom: 55px;
+        }
+
+        .about-premium-container {
+            position: relative;
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 35px;
+            align-items: stretch;
+        }
+
+        .about-premium-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 25px 10px;
+        }
+
+        .about-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            width: fit-content;
+            padding: 9px 15px;
+            border: 1px solid rgba(189, 131, 255, .25);
+            border-radius: 30px;
+            color: var(--accent);
+            background: rgba(189, 131, 255, .07);
+            font-size: .75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 28px;
+        }
+
+        .about-label-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 12px var(--accent);
+        }
+
+        .about-premium-heading {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(2.5rem, 5vw, 4.3rem);
+            line-height: 1.12;
+            font-weight: 700;
+            letter-spacing: -2px;
+            margin: 0 0 22px;
+        }
+
+        .about-premium-heading span {
+            display: block;
+            color: var(--accent);
+            text-shadow: 0 0 30px rgba(189, 131, 255, .2);
+        }
+
+        .about-premium-description {
+            color: var(--text-muted, #aaa);
+            font-size: 1.02rem;
+            line-height: 1.9;
+            max-width: 480px;
+        }
+
+        .about-premium-bottom {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+        .about-line {
+            width: 48px;
+            height: 2px;
+            background: var(--accent);
+            box-shadow: 0 0 12px var(--accent);
+        }
+
+        .about-signature {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: .78rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--accent);
+        }
+
+        .about-premium-card {
+            position: relative;
+            padding: 35px;
+            border-radius: 24px;
+            border: 1px solid rgba(189, 131, 255, .18);
+            background: linear-gradient(
+                145deg,
+                rgba(255,255,255,.055),
+                rgba(255,255,255,.015)
+            );
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            box-shadow: 0 20px 65px rgba(0,0,0,.18);
+            overflow: hidden;
+            transition: .35s ease;
+        }
+
+        .about-premium-card:hover {
+            border-color: rgba(189, 131, 255, .4);
+            transform: translateY(-5px);
+            box-shadow:
+                0 25px 70px rgba(0,0,0,.25),
+                0 0 35px rgba(189,131,255,.07);
+        }
+
+        .about-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(255,255,255,.09);
+        }
+
+        .about-card-header span:first-child {
+            color: var(--accent);
+            font-size: .75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .about-card-number {
+            color: rgba(255,255,255,.4);
+            font-size: .72rem;
+            letter-spacing: 1px;
+        }
+
+        .about-card-lead {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.38rem;
+            line-height: 1.55;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .about-card-content {
+            color: var(--text-muted, #aaa);
+            font-size: .94rem;
+            line-height: 1.85;
+            margin-bottom: 16px;
+        }
+
+        .about-highlight {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .about-info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 13px;
+            margin-top: 30px;
+        }
+
+        .about-info-item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 17px 14px;
+            border-radius: 15px;
+            background: rgba(255,255,255,.035);
+            border: 1px solid rgba(255,255,255,.07);
+            transition: .3s ease;
+        }
+
+        .about-info-item:hover {
+            background: rgba(189,131,255,.09);
+            border-color: rgba(189,131,255,.3);
+            transform: translateY(-3px);
+        }
+
+        .about-info-icon {
+            width: 42px;
+            height: 42px;
+            min-width: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: rgba(189,131,255,.12);
+            color: var(--accent);
+            font-size: 1.05rem;
+        }
+
+        .about-info-text {
+            min-width: 0;
+        }
+
+        .about-info-text small {
+            display: block;
+            color: rgba(255,255,255,.45);
+            font-size: .65rem;
+            letter-spacing: 1.3px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .about-info-text strong {
+            display: block;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: .92rem;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .about-bottom-note {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 23px;
+            color: var(--text-muted, #aaa);
+            font-size: .8rem;
+        }
+
+        .about-bottom-note i {
+            color: var(--accent);
+        }
+
+        /* About image */
+
+        .about-profile-image {
+            position: relative;
+            width: 220px;
+            height: 220px;
+            margin-bottom: 35px;
+        }
+
+        .about-profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid var(--accent);
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 0 35px rgba(189,131,255,.18);
+        }
+
+        .about-image-ring {
+            position: absolute;
+            inset: -12px;
+            border: 1px dashed var(--accent);
+            border-radius: 50%;
+            opacity: .5;
+            animation: aboutRingRotate 18s linear infinite;
+        }
+
+        @keyframes aboutRingRotate {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .about-premium-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .about-premium-left {
+                padding: 10px 0;
+            }
+
+            .about-premium-description {
+                max-width: 650px;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .about-premium-card {
+                padding: 23px 18px;
+            }
+
+            .about-premium-heading {
+                font-size: 2.65rem;
+            }
+
+            .about-info-grid {
+                gap: 9px;
+            }
+
+            .about-info-item {
+                gap: 9px;
+                padding: 13px 9px;
+            }
+
+            .about-info-icon {
+                width: 35px;
+                height: 35px;
+                min-width: 35px;
+                font-size: .9rem;
+            }
+
+            .about-info-text strong {
+                font-size: .78rem;
+            }
+
+            .about-info-text small {
+                font-size: .58rem;
+            }
+
+            .about-card-lead {
+                font-size: 1.18rem;
+            }
+
+            .about-profile-image {
+                width: 180px;
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background">
+        <div class="glow glow1"></div>
+        <div class="glow glow2"></div>
+        <div class="glow glow3"></div>
+
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+
+    <div class="cursor-blob"></div>
+    <div class="cursor-blob-glow"></div>
+
+    <!-- NAVIGATION -->
+    <header class="glass-nav">
+
+        <div class="logo">
+            <span class="logo-text">
+                Muhammad<span class="accent">Muneeb</span>
+            </span>
+        </div>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li>
+                    <a href="#contact" class="btn-contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="nav-socials">
+            <a href="https://github.com/muneebsatti447-tec/muneebsatti447-tec"
+                target="_blank" rel="noopener noreferrer" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="mailto:muneebsatti447@gmail.com">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+
+        <button class="mobile-menu-btn" type="button"
+            aria-label="Open navigation menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero section-padding">
+
+            <div class="hero-content">
+
+                <p class="greeting">Hi there, I am</p>
+
+                <h1 class="name-title">
+                    Muhammad <span class="accent">Muneeb</span>
+                </h1>
+
+                <h2 class="dynamic-text">
+                    I build <span class="typewriter" id="typewriter"></span>
+                    <span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-desc">
+                    A professional developer specializing in delivering
+                    high-performance Apps, interactive Web Experiences,
+                    and algorithmic Trading Bots. Let's turn your vision into reality.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">
+                        View My Work <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="btn-secondary">
+                        Get in Touch
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/muneebsatti447-tec/muneebsatti447-tec"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="mailto:muneebsatti447@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="profile-card">
+
+                    <div class="profile-img-container">
+                        <img
+                            id="profile-img"
+                            src="assets/profile pic.jpeg"
+                            alt="Muhammad Muneeb">
+                    </div>
+
+                    <div class="floating-badge badge-1">
+                        <i class="fas fa-mobile-alt"></i>
+                        App Development
+                    </div>
+
+                    <div class="floating-badge badge-2">
+                        <i class="fas fa-code"></i>
+                        Web Development
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PREMIUM ABOUT SECTION -->
+        <section id="about" class="about about-premium section-padding">
+
+            <h2 class="section-title">
+                About <span class="accent">Me</span>
+            </h2>
+
+            <div class="about-premium-container">
+
+                <!-- LEFT SIDE -->
+                <div class="about-premium-left">
+
+                    <div class="about-profile-image">
+                        <img
+                            id="about-img"
+                            src="assets/profile pic.jpeg"
+                            alt="Muhammad Muneeb">
+
+                        <span class="about-image-ring"></span>
+                    </div>
+
+                    <div class="about-label">
+                        <span class="about-label-dot"></span>
+                        THE PERSON BEHIND THE CODE
+                    </div>
+
+                    <h3 class="about-premium-heading">
+                        Turning Ideas Into
+                        <span>Digital Experiences.</span>
+                    </h3>
+
+                    <p class="about-premium-description">
+                        I believe technology is most powerful when it solves
+                        real problems. My goal is to transform creative ideas
+                        into meaningful digital products that people enjoy using.
+                    </p>
+
+                    <div class="about-premium-bottom">
+                        <span class="about-line"></span>
+                        <span class="about-signature">MUHAMMAD MUNEEB</span>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="about-premium-card glass-card">
+
+                    <div class="about-card-header">
+                        <span>PROFILE OVERVIEW</span>
+                        <span class="about-card-number">01 / ABOUT ME</span>
+                    </div>
+
+                    <h4 class="about-card-lead">
+                        A Computer Science student with a passion for
+                        <span class="about-highlight">building technology</span>
+                        that makes a difference.
+                    </h4>
+
+                    <p class="about-card-content">
+                        I'm a developer interested in modern web applications,
+                        mobile solutions, and intelligent automation. I enjoy
+                        exploring new technologies and turning complex ideas
+                        into simple, practical solutions.
+                    </p>
+
+                    <p class="about-card-content">
+                        From designing responsive interfaces and developing
+                        dynamic websites to building mobile applications,
+                        dashboards, and automation tools, I focus on creating
+                        digital experiences that balance
+                        <span class="about-highlight">
+                            functionality, performance, and usability.
+                        </span>
+                    </p>
+
+                    <p class="about-card-content">
+                        I continuously work on improving my skills,
+                        strengthening my technical knowledge, and learning
+                        new ways to build better software.
+                    </p>
+
+                    <div class="about-info-grid">
+
+                        <div class="about-info-item">
+                            <div class="about-info-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+
+                            <div class="about-info-text">
+                                <small>Education</small>
+                                <strong>BS Computer Science</strong>
+                            </div>
+                        </div>
+
+                        <div class="about-info-item">
+                            <div class="about-info-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+
+                            <div class="about-info-text">
+                                <small>Specialization</small>
+                                <strong>Web Development</strong>
+                            </div>
+                        </div>
+
+                        <div class="about-info-item">
+                            <div class="about-info-icon">
+                                <i class="fas fa-mobile-screen-button"></i>
+                            </div>
+
+                            <div class="about-info-text">
+                                <small>Technology</small>
+                                <strong>App Development</strong>
+                            </div>
+                        </div>
+
+                        <div class="about-info-item">
+                            <div class="about-info-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+
+                            <div class="about-info-text">
+                                <small>Mindset</small>
+                                <strong>Creative Thinking</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="about-bottom-note">
+                        <i class="fas fa-circle-check"></i>
+                        Always learning. Always building. Always improving.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="education section-padding">
+
+            <h2 class="section-title">
+                Academic <span class="accent">Credentials</span>
+            </h2>
+
+            <div class="education-container glass-card">
+
+                <div class="education-grid">
+
+                    <div class="education-details">
+
+                        <span class="education-badge">
+                            <i class="fas fa-graduation-cap"></i>
+                            University Education
+                        </span>
+
+                        <div class="uni-header">
+
+                            <a href="https://www.kicsit.edu.pk/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="uni-link-main"
+                                id="uni-url-anchor">
+
+                                <h3 id="education-uni-name">KICSIT</h3>
+
+                                <p class="uni-sub">
+                                    Khan Research Laboratories Institute of
+                                    Computer Science and Information Technology
+
+                                    <i class="fas fa-external-link-alt"
+                                        style="font-size: 0.85rem;"></i>
+                                </p>
+
+                            </a>
+
+                        </div>
+
+                        <div class="academic-stats">
+
+                            <div class="stat-card glass-glow">
+                                <span class="stat-num"
+                                    id="education-sem-completed">6</span>
+
+                                <span class="stat-label">
+                                    Semesters Completed
+                                </span>
+                            </div>
+
+                            <div class="stat-card glass-glow font-accent">
+                                <span class="stat-num"
+                                    id="education-sem-current">7th</span>
+
+                                <span class="stat-label">
+                                    Current Semester
+                                </span>
+                            </div>
+
+                            <div class="stat-card glass-glow">
+                                <span class="stat-num"
+                                    id="education-cgpa">3.27</span>
+
+                                <span class="stat-label">
+                                    Cumulative GPA
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <p class="education-text" id="education-desc-text">
+                            Pursuing a Bachelor of Science in Computer Science
+                            (BS CS). Immersive academic programs focusing on
+                            advanced algorithm designs, database normalization
+                            models, software engineering methodologies,
+                            web development systems.
+                        </p>
+
+                    </div>
+
+                    <div class="education-gallery">
+
+                        <div class="uni-carousel-wrapper"
+                            id="uni-carousel-wrapper">
+
+                            <div class="uni-image-grid">
+
+                                <img
+                                    id="university-img"
+                                    src="images/university/kicsit image.jpeg"
+                                    alt="KICSIT campus">
+
+                                <img
+                                    id="university-img-2"
+                                    src="images/university/kicsit image 2.jpeg"
+                                    alt="KICSIT campus second image">
+
+                            </div>
+
+                            <div class="uni-slider-dots"
+                                id="uni-slider-dots">
+
+                                <span class="card-slider-dot active"></span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills section-padding">
+
+            <h2 class="section-title">
+                My <span class="accent">Expertise</span>
+            </h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card glass-card">
+
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+
+                    <h3>Full Stack Web Development</h3>
+
+                    <p>
+                        Building modern, responsive, and high-performance
+                        websites with beautiful UI/UX, secure backend systems,
+                        and scalable architectures.
+                    </p>
+
+                    <ul class="skill-tags">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React.js</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>MongoDB</li>
+                        <li>REST APIs</li>
+                    </ul>
+
+                </div>
+
+                <div class="skill-card glass-card">
+
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-screen-button"></i>
+                    </div>
+
+                    <h3>Mobile App Development</h3>
+
+                    <p>
+                        Creating fast, intuitive, and cross-platform mobile
+                        applications for Android and iOS with excellent
+                        user experience.
+                    </p>
+
+                    <ul class="skill-tags">
+                        <li>Flutter</li>
+                        <li>Dart</li>
+                        <li>Firebase</li>
+                        <li>Android</li>
+                        <li>iOS</li>
+                        <li>UI Design</li>
+                    </ul>
+
+                </div>
+
+                <div class="skill-card glass-card">
+
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+
+                    <h3>AI Trading Bots</h3>
+
+                    <p>
+                        Developing intelligent algorithmic trading bots with
+                        automation, technical indicators, risk management,
+                        and real-time market execution.
+                    </p>
+
+                    <ul class="skill-tags">
+                        <li>Python</li>
+                        <li>Binance API</li>
+                        <li>Bybit API</li>
+                        <li>AI</li>
+                        <li>Backtesting</li>
+                        <li>Automation</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects section-padding">
+
+            <h2 class="section-title">
+                Featured <span class="accent">Projects</span>
+            </h2>
+
+            <p class="projects-subtitle">
+                Added natively from my workstation.
+            </p>
+
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="app">App</button>
+                <button class="filter-btn" data-filter="bot">Trading Bots</button>
+                <button class="filter-btn" data-filter="console">Console based</button>
+            </div>
+
+            <div class="projects-grid" id="project-container"></div>
+
+        </section>
+
+        <!-- 3D PROJECT SHOWCASE -->
+        <section id="project-showcase" class="project-showcase section-padding">
+
+            <div class="showcase-heading">
+
+                <span class="showcase-kicker">
+                    <i class="fas fa-cubes"></i>
+                    INTERACTIVE SHOWCASE
+                </span>
+
+                <h2 class="section-title">
+                    Projects in <span class="accent">Motion</span>
+                </h2>
+
+                <p class="showcase-subtitle">
+                    A rotating 3D gallery of my work. Hover to pause the motion.
+                </p>
+
+            </div>
+
+            <div class="orbit-stage"
+                aria-label="Rotating 3D project gallery">
+
+                <div class="orbit-glow"></div>
+                <div class="orbit-ring orbit-ring-one"></div>
+                <div class="orbit-ring orbit-ring-two"></div>
+
+                <div class="project-orbit" id="project-orbit"></div>
+
+            </div>
+
+            <p class="showcase-hint">
+                <i class="fas fa-mouse-pointer"></i>
+                Move your cursor over the gallery to pause it
+            </p>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact section-padding">
+
+            <div class="contact-box glass-card">
+
+                <h2 class="section-title">
+                    Let's Work <span class="accent">Together</span>
+                </h2>
+
+                <p class="contact-subtitle">
+                    Have a project in mind or want to collaborate?
+                    Feel free to contact me through email or GitHub.
+                </p>
+
+                <div class="contact-links">
+
+                    <a href="mailto:muneebsatti447@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                        muneebsatti447@gmail.com
+                    </a>
+
+                    <a href="https://github.com/muneebsatti447-tec/muneebsatti447-tec"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <i class="fab fa-github"></i>
+                        github.com/muneebsatti447-tec
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="glass-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+                Muhammad<span class="accent">Muneeb</span>
+            </div>
+
+            <p class="copyright">
+                &copy; 2026 Muhammad Muneeb. All Rights Reserved.
+
+                <a class="footer-admin-link" href="admin.html">
+                    Admin Login
+                </a>
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- CUSTOMIZER -->
+    <div class="customizer-trigger"
+        id="customizer-trigger"
+        title="Customize Portfolio">
+
+        <i class="fas fa-cog"></i>
+
+    </div>
+
+    <div class="customizer-panel" id="customizer-panel">
+
+        <div class="customizer-header">
+
+            <h3>Customizer Panel</h3>
+
+            <button class="customizer-close" id="customizer-close">
+                <i class="fas fa-times"></i>
+            </button>
+
+        </div>
+
+        <div class="customizer-body">
+
+            <div class="customizer-section">
+
+                <h4>
+                    <i class="fas fa-folder-plus"></i>
+                    <span id="project-form-title">Add New Project</span>
+                </h4>
+
+                <input type="hidden" id="cust-proj-id" value="">
+
+                <div class="customizer-group">
+                    <label>Project Title</label>
+
+                    <input type="text"
+                        id="cust-proj-title"
+                        class="customizer-input"
+                        placeholder="e.g. Trading Terminal">
+                </div>
+
+                <div class="customizer-group">
+                    <label>Category</label>
+
+                    <select id="cust-proj-cat" class="customizer-input">
+                        <option value="web">Web Development</option>
+                        <option value="app">App Development</option>
+                        <option value="bot">Trading Bot</option>
+                        <option value="console">Console Based</option>
+                    </select>
+                </div>
+
+                <div class="customizer-group">
+                    <label>Short Description</label>
+
+                    <textarea id="cust-proj-desc"
+                        class="customizer-input"
+                        rows="3"
+                        placeholder="Describe your project..."></textarea>
+                </div>
+
+                <div class="customizer-group">
+                    <label>Project Images (URLs or upload below)</label>
+
+                    <textarea id="cust-proj-images"
+                        class="customizer-input"
+                        rows="2"
+                        placeholder="Image URLs (one per line)"></textarea>
+                </div>
+
+                <div class="customizer-group">
+                    <label>Upload Project Picture</label>
+
+                    <label class="custom-file-upload">
+
+                        <input type="file"
+                            id="cust-proj-pic-upload"
+                            accept="image/*"
+                            style="display:none;">
+
+                        <i class="fas fa-images"></i>
+
+                        <span>Upload Picture to Add to List</span>
+
+                    </label>
+                </div>
+
+                <div class="customizer-group">
+                    <label>Live Demo URL</label>
+
+                    <input type="text"
+                        id="cust-proj-live"
+                        class="customizer-input"
+                        placeholder="#">
+                </div>
+
+                <div class="customizer-group">
+                    <label>GitHub Code URL</label>
+
+                    <input type="text"
+                        id="cust-proj-code"
+                        class="customizer-input"
+                        placeholder="#">
+                </div>
+
+                <div class="customizer-actions" style="margin-top: 15px;">
+
+                    <button class="btn-customizer-primary"
+                        id="btn-save-project">
+
+                        <i class="fas fa-check"></i>
+                        Save Project
+
+                    </button>
+
+                    <button class="btn-customizer-secondary"
+                        id="btn-reset-project-form"
+                        style="display:none;">
+
+                        Cancel Edit
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="customizer-section">
+
+                <h4>
+                    <i class="fas fa-file-code"></i>
+                    Make Changes Permanent
+                </h4>
+
+                <p style="font-size:0.8rem;color:var(--text-muted);
+                    margin-bottom:12px;line-height:1.4;">
+
+                    Locally saved changes will persist on your device.
+                    To apply changes permanently, export the configuration
+                    code below and paste it into js/project_data.js or
+                    copy the profile variables.
+
+                </p>
+
+                <div class="customizer-actions">
+
+                    <button class="btn-customizer-primary"
+                        id="btn-export-config">
+
+                        <i class="fas fa-file-export"></i>
+                        Export projectData JS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PROJECT DETAILS MODAL -->
+    <div class="modal-overlay" id="project-modal">
+
+        <div class="modal-container">
+
+            <button class="modal-close-btn" id="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="modal-slider-wrapper">
+
+                <button class="card-slider-arrow left"
+                    id="modal-arrow-left">
+
+                    <i class="fas fa-chevron-left"></i>
+
+                </button>
+
+                <button class="card-slider-arrow right"
+                    id="modal-arrow-right">
+
+                    <i class="fas fa-chevron-right"></i>
+
+                </button>
+
+                <div id="modal-slides-container"
+                    style="width:100%;height:100%;"></div>
+
+                <div class="card-slider-dots"
+                    id="modal-slider-dots"></div>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="modal-meta-row">
+
+                    <span class="modal-tag" id="modal-project-tag">
+                        Web Development
+                    </span>
+
+                </div>
+
+                <h3 class="modal-title" id="modal-project-title">
+                    Project Title
+                </h3>
+
+                <p class="modal-desc" id="modal-project-desc">
+                    Detailed project description goes here.
+                </p>
+
+                <div class="modal-actions">
+
+                    <a href="#"
+                        class="btn-primary"
+                        id="modal-link-demo"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style="display:none;">
+
+                        Live Demo
+                        <i class="fas fa-external-link-alt"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="btn-secondary"
+                        id="modal-link-code"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        GitHub Code
+                        <i class="fab fa-github"></i>
+
+                    </a>
+
+                    <button class="btn-edit-project"
+                        id="modal-btn-edit">
+
+                        <i class="fas fa-edit"></i>
+                        Edit Project
+
+                    </button>
+
+                    <button class="btn-customizer-danger"
+                        id="modal-btn-delete"
+                        style="border-radius:35px;padding:10px 20px;">
+
+                        <i class="fas fa-trash-alt"></i>
+                        Delete
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ALERT -->
+    <div class="custom-alert" id="custom-alert">
+
+        <i class="fas fa-check-circle"></i>
+
+        <span id="custom-alert-msg">
+            Changes saved successfully!
+        </span>
+
+    </div>
+
+    <!-- SCRIPTS -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+    <script src="js/project_data.js"></script>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+    <!-- Firebase Configuration -->
+    <script src="js/firebase-config.js"></script>
+
+    <script src="js/firebase-service.js"></script>
+
+    <!-- Main Portfolio Script -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

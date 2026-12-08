@@ -1,0 +1,20 @@
+{
+  "profileName": "Muhammad Muneeb",
+  "profileBio": "A professional developer specializing in delivering high-performance Apps, interactive Web Experiences, and algorithmic Trading Bots. Let's turn your vision into reality.",
+  "profileTitles": ["Web Applications", "Mobile Apps", "Trading Bots", "Console Based"],
+  "profilePic": "",
+  "uniPic": "",
+  "education": {
+    "universityName": "KICSIT",
+    "semestersCompleted": "6",
+    "currentSemester": "7th",
+    "cgpa": "3.27",
+    "description": "Pursuing a Bachelor of Science in Computer Science (BS CS). Immersive academic programs focusing on advanced algorithm designs, database normalization models, software engineering methodologies, web development systems."
+  },
+  "theme": { "accent": "#bd83ff", "background": "#090710" },
+  "projects": [
+    {"id":1,"title":"Restaurant App","description":"An Android application for restaurant management. Users can register, log in, and browse the menu, while administrators can add, update, and delete menu items. The app uses Firebase for backend services.","images":["assets/R1.jpeg","assets/R2.jpeg","assets/R3.jpeg","assets/R4.jpeg","assets/R5.jpeg","assets/R6.jpeg"],"category":"app","liveUrl":"","githubUrl":"https://github.com/muneebsatti447-tec/Restaurant-App"},
+    {"id":2,"title":"Hostel Management System","description":"A C# and .NET console-based hostel management system. It includes student and staff records, room allocation, complaints, attendance, finance and reports, with JSON-based data storage and service classes for core operations.","images":["assets/h2.jpg"],"category":"console","liveUrl":"","githubUrl":"https://github.com/muneebsatti447-tec/Smart-Hostel-Management-System"},
+    {"id":3,"title":"Pocket Option Bot","description":"A desktop workflow automation project that coordinates Pocket Option with a trade manager, updates trade amounts, records win/loss outcomes, and applies a configurable daily stop-loss. Automated trading involves financial risk; this project is shared for educational purposes.","images":["assets/p1.jpg"],"category":"bot","liveUrl":"","githubUrl":"https://github.com/muneebsatti447-tec/Pocket_Option_bot/tree/main"}
+  ]
+}
